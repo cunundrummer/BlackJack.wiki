@@ -11,7 +11,7 @@ Atm, the following rules will be in place ( but still being resolved for clarifi
 - if dealer has BJ, then start new round, otherwise the game proceeds
 - if a player has 2 of the same number card, ie, 5 5, they can split.  
 - split hands are not insurable
-- splitting can happen upto 3(subject to change) times but only on first level of split.  Meaning a player cannot split after hitting.
+- splitting can happen upto 3(subject to change) times but only on first level of a split.  Meaning a player cannot split after hitting.
 - splits *should* be done before the dealer draws third card.  ie. player sees dealer 2 cards and decides to split, can split again and does, can do one more time but refuses.  No more splitting allowed. Other players get there card, as does dealer. player decides to take action on each of his hand(hit, stand), and then each player does same, as does dealer until completion of round. *note: After going through a few sites, it seems rules for splitting can be different, so I settled on these rules that I wrote.
 - players can double on initial hand (first 2 cards dealt) which will automatically make another bet of his bet size as long as they have the money to do it, but will not be able to move forward after round. They will be dealt only 1 card afterwords determing whether they win or lose there betx2 and will be out until the next round. 
 - players can double on splits as per doubleing rules
