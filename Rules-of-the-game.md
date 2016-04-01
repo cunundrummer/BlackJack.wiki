@@ -5,7 +5,7 @@ Atm, the following rules will be in place ( but still being resolved for clarifi
 - dealer deals card to himself, face down
 - dealer deals second card to player(s) face up
 - dealer deals second card to himself, face up
-- if dealers second card is an Ace, all players are asked for insurance.
+- if dealers first card is an Ace, all players are asked for insurance.
 - dealer checks his hand
 - insurance payouts are resolved.
 - if dealer has BJ, then start new round, otherwise the game proceeds
